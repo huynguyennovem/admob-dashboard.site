@@ -7,7 +7,7 @@ AdGauge - AdMob Dashboard is a personal Flutter mobile app for AdMob publishers.
 Marketing site: https://admob-dashboard.site/
 Status: Available on Google Play and the App Store (Android and iOS).
 Package: com.adgauge.admobdashboard
-Support email: admob.dashboard.app@gmail.com
+Support email: support@admob-dashboard.site
 
 ## Value proposition
 

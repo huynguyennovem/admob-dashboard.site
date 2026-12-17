@@ -11,7 +11,7 @@ This file is a curated overview for AI assistants and LLMs. Full expanded copy i
 - Package / bundle intent: `com.adgauge.admobdashboard`
 - Auth: Google Sign-In
 - API scope: `https://www.googleapis.com/auth/admob.readonly`
-- Support: admob.dashboard.app@gmail.com
+- Support: support@admob-dashboard.site
 
 ## Product
 

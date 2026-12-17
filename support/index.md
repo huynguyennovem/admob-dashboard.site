@@ -1,10 +1,10 @@
 # Support — AdGauge - AdMob Dashboard
 
-Need help with AdGauge - AdMob Dashboard? Start with the FAQ below, or email admob.dashboard.app@gmail.com.
+Need help with AdGauge - AdMob Dashboard? Start with the FAQ below, or email support@admob-dashboard.site.
 
 ## Contact
 
-- Email: admob.dashboard.app@gmail.com
+- Email: support@admob-dashboard.site
 - Home: https://admob-dashboard.site/
 
 ## Download

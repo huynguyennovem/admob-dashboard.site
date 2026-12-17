@@ -52,4 +52,4 @@ We may update these Terms from time to time. The “Last updated” date will ch
 
 ## 10. Contact
 
-Questions about these Terms: admob.dashboard.app@gmail.com
+Questions about these Terms: support@admob-dashboard.site

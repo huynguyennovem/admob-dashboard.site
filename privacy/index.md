@@ -46,4 +46,4 @@ We may update this Privacy Policy from time to time. The “Last updated” date
 
 ## 8. Contact
 
-Questions about privacy: admob.dashboard.app@gmail.com
+Questions about privacy: support@admob-dashboard.site

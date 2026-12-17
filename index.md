@@ -35,4 +35,4 @@ This is the marketing site for AdGauge - AdMob Dashboard at [https://admob-dashb
 
 ## Contact
 
-- Email: [admob.dashboard.app@gmail.com](mailto:admob.dashboard.app@gmail.com)
+- Email: [support@admob-dashboard.site](mailto:support@admob-dashboard.site)
